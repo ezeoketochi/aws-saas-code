@@ -69,8 +69,8 @@ Resources:
   EC2Instance:
     Type: AWS::EC2::Instance
     Properties:
-      InstanceType: t2.micro
-      ImageId: ami-0d7a109bf30624c99
+      InstanceType: t3.micro
+      ImageId: ami-0c1bed477f4225f83
       SecurityGroupIds:
       - !Ref SecurityGroup
       SubnetId: !Ref PublicSubnet
